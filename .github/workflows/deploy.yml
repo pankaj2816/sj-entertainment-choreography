@@ -35,7 +35,7 @@ jobs:
         run: npm run build
         env:
           GITHUB_PAGES: "true"
-          NEXT_PUBLIC_SITE_URL: "https://panbhav.github.io/sj-entertainment-choreography"
+          NEXT_PUBLIC_SITE_URL: "https://sjentertainmentchoreography.com"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

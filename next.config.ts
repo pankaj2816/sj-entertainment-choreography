@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const isGithubPages = process.env.GITHUB_PAGES === "true";
-const basePath = isGithubPages ? "/sj-entertainment-choreography" : "";
+// Custom domain (sjentertainmentchoreography.com) serves from the root, so no basePath.
+// Set PAGES_BASE_PATH="/sj-entertainment-choreography" only if deploying to panbhav.github.io/<repo>.
+const basePath = isGithubPages ? (process.env.PAGES_BASE_PATH ?? "") : "";
 
 const nextConfig: NextConfig = {
   output: isGithubPages ? "export" : undefined,
