@@ -91,7 +91,7 @@ export default function HomePage() {
       <section className="founder-section">
         <div className="site-container founder-grid">
           <div className="founder-art relative">
-            <ResponsiveImage media={{ ...getMedia('portrait-sajid-joya'), caption: undefined }} variant="wine" />
+            <ResponsiveImage media={{ ...getMedia('portrait-sajid-joya-studio'), caption: undefined }} variant="wine" />
             <div className="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#2C0713]/85 backdrop-blur-md text-[#D4B272] border border-[#BD954E]/40 text-xs font-semibold tracking-wider uppercase shadow-lg">
               <Sparkles size={12} className="text-[#D4B272]" />
               <span>15+ Years of Experience</span>
