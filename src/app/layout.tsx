@@ -27,7 +27,13 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  icons: { icon: withBasePath('/icon.svg'), shortcut: withBasePath('/icon.svg'), apple: withBasePath('/icon.svg') },
+  icons: {
+    icon: [
+      { url: withBasePath('/icon-192.png'), sizes: '192x192', type: 'image/png' },
+      { url: withBasePath('/icon-512.png'), sizes: '512x512', type: 'image/png' },
+    ],
+    apple: { url: withBasePath('/apple-touch-icon.png'), sizes: '180x180', type: 'image/png' },
+  },
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://sjentertainmentchoreography.com"),
   title: {
     template: "%s | SJ Entertainment Choreography",
